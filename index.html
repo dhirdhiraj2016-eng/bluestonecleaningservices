@@ -1,74 +1,290 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bluestone Cleaning Services</title>
-<meta name="description" content="Bluestone Cleaning Services provides professional commercial and residential cleaning solutions across the Quinte Area.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1f33" />
+  <title>Bluestone Cleaning Services | Quinte Area</title>
+  <meta name="description" content="Professional commercial and residential cleaning services across Belleville, Trenton, Quinte West, Prince Edward County and surrounding areas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <div class="announcement">
+    <span>Serving Belleville, Trenton, Quinte West & Prince Edward County</span>
+    <a href="#quote">Request a free quote</a>
+  </div>
 
-<header>
-<div class="logo">Bluestone <span>Cleaning Services</span></div>
-<nav>
-<a href="#services">Services</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
-<a class="quote-btn" href="#contact">Get Free Quote</a>
-</header>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Bluestone Cleaning Services home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 3 41 13v22L24 45 7 35V13L24 3Z"/><path d="M16 29c5-1 7-5 8-11 2 7 5 10 10 11-6 0-9 3-10 8-1-5-3-8-8-8Z"/></svg>
+      </span>
+      <span><strong>Bluestone</strong><small>Cleaning Services</small></span>
+    </a>
 
-<section class="hero">
-<div>
-<h1>Professional Cleaning.<br>Reliable Maintenance.<br>Exceptional Standards.</h1>
-<p>Commercial and residential cleaning solutions across Belleville, Quinte West, Trenton and surrounding areas.</p>
-<a class="primary" href="#contact">Request Free Quote</a>
-</div>
-</section>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
-<section class="trust">
-<div>✓ Fully Insured</div>
-<div>✓ Reliable Team</div>
-<div>✓ Customized Plans</div>
-<div>✓ Quality Guaranteed</div>
-</section>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#process">Our Process</a>
+      <a href="#about">About</a>
+      <a href="#quote" class="nav-cta">Get a Quote</a>
+    </nav>
+  </header>
 
-<section id="services">
-<h2>Our Services</h2>
-<div class="cards">
-<div class="card"><h3>Commercial Cleaning</h3><p>Offices, retail spaces and professional facilities.</p></div>
-<div class="card"><h3>Property Maintenance</h3><p>Buildings, rentals and common areas.</p></div>
-<div class="card"><h3>Deep Cleaning</h3><p>Move-in/out and detailed cleaning.</p></div>
-<div class="card"><h3>Floor Care</h3><p>Professional floor cleaning and maintenance.</p></div>
-<div class="card"><h3>Residential Cleaning</h3><p>Homes, apartments and condos.</p></div>
-<div class="card"><h3>Specialized Cleaning</h3><p>Custom solutions for unique needs.</p></div>
-</div>
-</section>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
 
-<section id="about" class="about">
-<h2>A Higher Standard Of Clean</h2>
-<p>Bluestone Cleaning Services delivers dependable cleaning solutions with professionalism, attention to detail and reliable communication.</p>
-</section>
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Professional cleaning across the Quinte region</div>
+        <h1>Cleaner spaces.<br><em>Stronger impressions.</em></h1>
+        <p>Bluestone delivers dependable commercial and residential cleaning with clear communication, flexible plans and consistent quality.</p>
 
-<section id="contact">
-<h2>Request Your Free Quote</h2>
-<form>
-<input placeholder="Your Name">
-<input placeholder="Company Name">
-<input placeholder="Email">
-<input placeholder="Phone Number">
-<textarea placeholder="Tell us about your cleaning needs"></textarea>
-<button>Submit Request</button>
-</form>
-</section>
+        <div class="hero-actions">
+          <a href="#quote" class="btn btn-primary">Request Free Quote</a>
+          <a href="#services" class="btn btn-secondary">Explore Services</a>
+        </div>
 
-<footer>
-<h2>Bluestone Cleaning Services</h2>
-<p>Professional Cleaning & Property Maintenance Solutions</p>
-</footer>
+        <div class="hero-trust">
+          <div><strong>Flexible</strong><span>Scheduling</span></div>
+          <div><strong>Local</strong><span>Quinte Team</span></div>
+          <div><strong>Detailed</strong><span>Quality Checks</span></div>
+        </div>
+      </div>
 
-<script src="script.js"></script>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card main-card">
+          <div class="card-topline">
+            <span class="status-dot"></span>
+            <span>Service plan active</span>
+            <span class="card-pill">Weekly</span>
+          </div>
+          <div class="building-illustration">
+            <div class="building-window-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="shine shine-a"></div>
+            <div class="shine shine-b"></div>
+          </div>
+          <div class="check-row"><span>✓</span><p><b>Office cleaning complete</b><small>All checklist items reviewed</small></p></div>
+        </div>
+
+        <div class="floating-card rating-card">
+          <div class="stars">★★★★★</div>
+          <strong>Professional standards</strong>
+          <small>Built for long-term client relationships</small>
+        </div>
+
+        <div class="floating-card schedule-card">
+          <span class="calendar-icon">19</span>
+          <p><strong>Flexible service</strong><small>Day, evening or recurring plans</small></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <p>Designed for businesses, property managers and homeowners who value reliability</p>
+      <div class="trust-items">
+        <span>Commercial Cleaning</span>
+        <span>Property Maintenance</span>
+        <span>Deep Cleaning</span>
+        <span>Residential Cleaning</span>
+      </div>
+    </section>
+
+    <section id="services" class="section services-section">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">What we do</p>
+          <h2>Professional services for every type of space</h2>
+        </div>
+        <p>From recurring commercial cleaning to one-time detailed service, we build practical plans around your property, schedule and priorities.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card featured">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 21V3h12v18M8 7h4M8 11h4M8 15h4M16 9h4v12H2"/></svg>
+          </div>
+          <span class="service-tag">Most requested</span>
+          <h3>Commercial Cleaning</h3>
+          <p>Reliable recurring service for offices, retail spaces, clinics, professional buildings and common areas.</p>
+          <ul>
+            <li>Daily, weekly or custom schedules</li>
+            <li>Washrooms, floors and shared spaces</li>
+            <li>Detailed scope-of-work planning</li>
+          </ul>
+          <a href="#quote">Request commercial pricing →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9H3v-9Zm5 9v-6h8v6"/></svg></div>
+          <h3>Residential Cleaning</h3>
+          <p>Thorough home, apartment and condo cleaning designed around your routine.</p>
+          <a href="#quote">Learn more →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="m4 19 7-7m2-2 7-7M14 3l7 7M3 14l7 7"/></svg></div>
+          <h3>Deep Cleaning</h3>
+          <p>Detailed top-to-bottom service for move-ins, move-outs, turnovers and resets.</p>
+          <a href="#quote">Learn more →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/></svg></div>
+          <h3>Floor Care</h3>
+          <p>Routine hard-floor care, carpet vacuuming and maintenance planning.</p>
+          <a href="#quote">Learn more →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg></div>
+          <h3>Property Maintenance</h3>
+          <p>Support for rental properties, entrances, common areas and scheduled upkeep.</p>
+          <a href="#quote">Learn more →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="industries" class="industries-section">
+      <div class="industries-copy">
+        <p class="kicker light">Built for your industry</p>
+        <h2>Cleaning plans that match how your space is actually used</h2>
+        <p>Every property has different traffic, safety and presentation needs. We tailor the scope instead of forcing every client into the same package.</p>
+        <a href="#quote" class="btn btn-light">Discuss Your Property</a>
+      </div>
+      <div class="industry-list">
+        <div><span>01</span><p><strong>Offices & professional spaces</strong><small>Reception areas, workstations, meeting rooms and washrooms</small></p></div>
+        <div><span>02</span><p><strong>Property management</strong><small>Common areas, turnovers and recurring building support</small></p></div>
+        <div><span>03</span><p><strong>Retail & customer-facing spaces</strong><small>Consistent presentation before and after business hours</small></p></div>
+        <div><span>04</span><p><strong>Residential properties</strong><small>Routine, deep and move-related cleaning</small></p></div>
+      </div>
+    </section>
+
+    <section id="process" class="section process-section">
+      <div class="section-heading compact">
+        <div>
+          <p class="kicker">Simple from day one</p>
+          <h2>A clear process with no guesswork</h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <article>
+          <span>01</span>
+          <h3>Walkthrough</h3>
+          <p>We learn about your space, priorities, schedule and service expectations.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Custom plan</h3>
+          <p>You receive a practical cleaning scope built around your actual needs.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Service delivery</h3>
+          <p>Work is completed consistently with attention to high-use and high-visibility areas.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Quality follow-up</h3>
+          <p>We stay responsive and adjust the plan as your property needs change.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="about-card">
+        <div class="about-visual">
+          <div class="about-badge">
+            <strong>Local service</strong>
+            <span>Built around the Quinte community</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="kicker">Why Bluestone</p>
+          <h2>Professional enough for business. Personal enough to care.</h2>
+          <p>Bluestone Cleaning Services was created to deliver the kind of dependable service clients should be able to expect: clear communication, consistent standards and practical solutions.</p>
+          <div class="about-points">
+            <div><span>✓</span><p><strong>Reliable communication</strong><small>Clear updates and quick responses</small></p></div>
+            <div><span>✓</span><p><strong>Flexible service plans</strong><small>One-time or recurring options</small></p></div>
+            <div><span>✓</span><p><strong>Detail-focused work</strong><small>High-visibility areas never overlooked</small></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote" class="quote-section">
+      <div class="quote-copy">
+        <p class="kicker light">Free consultation</p>
+        <h2>Tell us about your space</h2>
+        <p>Share a few details and we’ll follow up to discuss the right service plan for your property.</p>
+        <div class="contact-mini">
+          <span>Serving</span>
+          <strong>Belleville · Trenton · Quinte West · Prince Edward County</strong>
+        </div>
+      </div>
+
+      <form class="quote-form" action="https://formsubmit.co/YOUR-EMAIL-HERE" method="POST">
+        <input type="hidden" name="_subject" value="New Bluestone Quote Request">
+        <input type="hidden" name="_captcha" value="false">
+
+        <div class="form-grid">
+          <label>Full name<input type="text" name="name" placeholder="Your name" required></label>
+          <label>Phone number<input type="tel" name="phone" placeholder="(613) 555-0123" required></label>
+          <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+          <label>Property type
+            <select name="property_type" required>
+              <option value="">Select one</option>
+              <option>Office / Commercial</option>
+              <option>Retail</option>
+              <option>Property Management</option>
+              <option>Residential</option>
+              <option>Move-In / Move-Out</option>
+              <option>Other</option>
+            </select>
+          </label>
+        </div>
+
+        <label>How can we help?
+          <textarea name="message" placeholder="Tell us about the space, frequency and services you need." required></textarea>
+        </label>
+
+        <button class="btn btn-primary form-btn" type="submit">Request My Free Quote</button>
+        <p class="form-note">Before publishing, replace <b>YOUR-EMAIL-HERE</b> in the form code with your real email address.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark">
+          <svg viewBox="0 0 48 48"><path d="M24 3 41 13v22L24 45 7 35V13L24 3Z"/><path d="M16 29c5-1 7-5 8-11 2 7 5 10 10 11-6 0-9 3-10 8-1-5-3-8-8-8Z"/></svg>
+        </span>
+        <span><strong>Bluestone</strong><small>Cleaning Services</small></span>
+      </a>
+      <p>Professional cleaning and property maintenance solutions across the Quinte region.</p>
+      <a href="#quote" class="footer-cta">Get a Free Quote →</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Bluestone Cleaning Services</span>
+      <span>Website ready for GitHub Pages</span>
+    </div>
+  </footer>
+
+  <a class="mobile-quote" href="#quote">Get a Free Quote</a>
+  <script src="script.js"></script>
 </body>
 </html>
