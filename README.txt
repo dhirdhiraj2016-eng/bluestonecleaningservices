@@ -1,20 +1,21 @@
-BLUESTONE PREMIUM WEBSITE
+BLUESTONE V3 WEBSITE
 
-UPLOAD TO GITHUB PAGES:
-1. Open your GitHub repository.
-2. Delete the old index.html, style.css and script.js.
-3. Upload the new index.html, style.css and script.js from this folder.
-4. Commit the changes.
-5. GitHub Pages will update automatically.
+FILES TO UPLOAD TO GITHUB:
+- index.html
+- commercial.html
+- residential.html
+- about.html
+- contact.html
+- quote.html
+- style.css
+- script.js
 
-IMPORTANT — QUOTE FORM:
-Open index.html and find:
+BEFORE LAUNCH:
+1. In contact.html and quote.html, replace YOUR-EMAIL-HERE with the email that should receive form messages.
+2. Replace the placeholder phone/email text on contact.html.
+3. Do not claim insured, bonded, WSIB-covered, guaranteed, certified or background-checked unless those statements are true and documented.
+4. Upload all website files directly to the root of your GitHub repository.
+5. CNAME.example.txt is only for later. When you buy bluestonecleaning.ca, rename it to CNAME and upload it.
 
-https://formsubmit.co/YOUR-EMAIL-HERE
-
-Replace YOUR-EMAIL-HERE with the email address where you want quote requests sent.
-
-Example:
-https://formsubmit.co/bluestonecleaningservices@gmail.com
-
-The first time a quote is submitted, FormSubmit may send an activation email.
+FORM SETUP:
+The website uses FormSubmit. On the first submission, FormSubmit may email you an activation link. Approve it before forms begin forwarding messages.
