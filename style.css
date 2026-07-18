@@ -1,0 +1,22 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{color:#1b263b;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:25px 8%;box-shadow:0 2px 15px #ddd}
+.logo{font-size:28px;font-weight:bold;color:#12355b}
+.logo span{display:block;font-size:13px;color:#777}
+nav{display:flex;gap:25px}
+nav a{text-decoration:none;color:#222;font-weight:bold}
+.quote-btn,.primary,button{background:#12355b;color:white;padding:14px 25px;border-radius:30px;text-decoration:none;border:0}
+.hero{min-height:80vh;padding:10% 8%;background:linear-gradient(#12355bcc,#12355bcc),url('images/cleaning.jpg');background-size:cover;color:white}
+.hero h1{font-size:55px;line-height:1.2;margin-bottom:20px}
+.hero p{font-size:20px;margin-bottom:30px}
+section{padding:70px 8%}
+h2{text-align:center;color:#12355b;font-size:38px;margin-bottom:35px}
+.trust,.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;padding:50px 8%;text-align:center}
+.cards{grid-template-columns:repeat(3,1fr)}
+.card{padding:30px;box-shadow:0 10px 25px #ddd;border-radius:15px}
+.about{text-align:center;background:#f5f7fa}
+form{max-width:600px;margin:auto;display:flex;flex-direction:column;gap:15px}
+input,textarea{padding:15px;border:1px solid #ccc;border-radius:8px}
+textarea{height:130px}
+footer{background:#0b1d33;color:white;text-align:center;padding:40px}
+@media(max-width:900px){.cards,.trust{grid-template-columns:1fr}.hero h1{font-size:36px}header{flex-direction:column;gap:20px}}
